@@ -1,16 +1,18 @@
 body {
     font-family: -apple-system, "Segoe UI", sans-serif;
     margin: 0;
+    color: #222222;
 }
 
 .navbar {
-    background-color: #f2f2f2;
-    padding: 15px 30px;
-    border-bottom: 1px solid #dddddd;
+    background-color: #1f2a36;
+    padding: 18px 30px;
 }
 
 .sitetitle {
     font-weight: bold;
+    color: white;
+    letter-spacing: 1px;
 }
 
 .links {
@@ -18,20 +20,38 @@ body {
 }
 
 a {
-    color: #555555;
+    color: #aab4bf;
     text-decoration: none;
-    margin-left: 20px;
+    margin-left: 24px;
 }
 
 .current {
-    color: black;
+    color: white;
     font-weight: bold;
 }
 
 .content {
     max-width: 950px;
     margin: auto;
-    padding: 20px 30px;
+    padding: 30px 30px 80px 30px;
+}
+
+h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    margin-top: 60px;
+    padding-top: 30px;
+    border-top: 1px solid #e3e3e3;
+    color: #1f2a36;
+}
+
+p {
+    font-size: 17px;
+    color: #444444;
+    margin-bottom: 18px;
 }
 
 iframe {
