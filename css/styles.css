@@ -29,7 +29,11 @@ a {
 }
 
 .content {
-    max-width: 800px;
+    max-width: 950px;
     margin: auto;
     padding: 20px 30px;
+}
+
+iframe {
+    border: none;
 }
