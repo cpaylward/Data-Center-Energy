@@ -17,7 +17,15 @@
 
         <div class="content">
             <h1>Data and Method</h1>
-            <p>Data text goes here.</p>
+            <h2>Sources</h2>
+            <p>All electricity data come from the U.S. Energy Information Administration (EIA). We used three datasets.</p>
+            <p>The <strong>EIA-861 Annual Electric Power Industry Report</strong> provides utility-level data on electricity sales, revenues, and customer counts by sector for every electric utility in the United States. We downloaded the annual ZIP files for 2015 through 2025 and used the Sales to Ultimate Customers files to extract residential revenues and sales for Dominion Energy Virginia (Virginia Electric and Power Co) and Appalachian Power Co in Virginia.</p>
+            <p>The <strong>EIA-861 Historical Summary</strong> (HS861) provides state-level annual data going back to 2010. We used this file to compare residential price growth and commercial sales growth across all 50 states and D.C. from 2017 to 2025.</p>
+            <p>The <strong>EIA-861M Monthly Electric Power Industry Report</strong> provides state-level monthly data on electricity prices by sector. We used this file to track Virginia's residential price through 2026 and compare it to Maryland and North Carolina.</p>
+            <h2>Method</h2>
+            <p>Residential price in cents per kilowatt-hour is calculated as revenues in thousands of dollars divided by sales in megawatt-hours, multiplied by 1,000. This converts thousand-dollar revenues and megawatt-hour sales into cents per kilowatt-hour.</p>
+            <p>For state-level price comparisons we index each state's residential price to 2017 equal to 100, so the lines show growth from a common starting point rather than absolute price levels. For the utility-level comparison we show prices in cents per kilowatt-hour directly.</p>
+            <p>All cleaning and analysis was done in Python using pandas. The notebooks and raw data files are available in our <a href="https://github.com/cpaylward/data-center-energy" target="_blank">GitHub repository</a>.</p>
         </div>
     </body>
 </html>
